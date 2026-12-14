@@ -1,0 +1,101 @@
+[
+  {
+    "id": "laptop-0",
+    "name": "StudyBook A",
+    "price": 550,
+    "currency": "USD",
+    "category": "laptop",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 256
+    },
+    "source_url": "urn:seed:laptop-0"
+  },
+  {
+    "id": "laptop-1",
+    "name": "StudyBook B",
+    "price": 700,
+    "currency": "USD",
+    "category": "laptop",
+    "specifications": {
+      "ram_gb": 16,
+      "storage_gb": 512
+    },
+    "source_url": "urn:seed:laptop-1"
+  },
+  {
+    "id": "laptop-2",
+    "name": "StudyBook C",
+    "price": 850,
+    "currency": "USD",
+    "category": "laptop",
+    "specifications": {
+      "ram_gb": 32,
+      "storage_gb": 1024
+    },
+    "source_url": "urn:seed:laptop-2"
+  },
+  {
+    "id": "phone-0",
+    "name": "Demo Phone A",
+    "price": 180,
+    "currency": "USD",
+    "category": "phone",
+    "specifications": {
+      "ram_gb": 4,
+      "storage_gb": 64
+    },
+    "source_url": "urn:seed:phone-0"
+  },
+  {
+    "id": "phone-1",
+    "name": "Demo Phone B",
+    "price": 320,
+    "currency": "USD",
+    "category": "phone",
+    "specifications": {
+      "ram_gb": 6,
+      "storage_gb": 128
+    },
+    "source_url": "urn:seed:phone-1"
+  },
+  {
+    "id": "phone-2",
+    "name": "Demo Phone C",
+    "price": 480,
+    "currency": "USD",
+    "category": "phone",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 256
+    },
+    "source_url": "urn:seed:phone-2"
+  },
+  {
+    "id": "headphones-0",
+    "name": "Demo Audio A",
+    "price": 35,
+    "currency": "USD",
+    "category": "headphones",
+    "specifications": {},
+    "source_url": "urn:seed:headphones-0"
+  },
+  {
+    "id": "headphones-1",
+    "name": "Demo Audio B",
+    "price": 65,
+    "currency": "USD",
+    "category": "headphones",
+    "specifications": {},
+    "source_url": "urn:seed:headphones-1"
+  },
+  {
+    "id": "headphones-2",
+    "name": "Demo Audio C",
+    "price": 95,
+    "currency": "USD",
+    "category": "headphones",
+    "specifications": {},
+    "source_url": "urn:seed:headphones-2"
+  }
+]
